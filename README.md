@@ -5,7 +5,7 @@ The latest music from the past month delivered to your inbox
 - Node 20 or greater
 - A YouTube Data API key
 
-Get additional dependencies with `npm install`
+Get additional dependencies with `brew install pkg-config cairo pango libpng jpeg giflib librsvg pixman python-setuptools` and `npm install`
 
 ## Development
 Before developing duplicate the `config.example.json` file and populate with values. Only the YouTube value (a key for the YouTube Data API) is required to develop locally.
