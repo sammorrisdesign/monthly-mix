@@ -7,7 +7,7 @@ const javascript = require('./compile/javascript.js');
 
 browserSync.init({
   server: './.build',
-  port: 8000,
+  port: 8080,
   open: false
 });
 
